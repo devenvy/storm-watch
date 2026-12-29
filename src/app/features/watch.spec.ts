@@ -3,11 +3,11 @@ import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideRouter, Router } from '@angular/router';
 
-import { Watch } from './watch';
 import { AlertsStore } from '../core/alerts.store';
 import { STORAGE_BACKEND, type StorageBackend } from '../core/storage/storage-backend';
 import { LineupStore } from '../iptv/lineup.store';
 import { Player, type PlayerStatus } from '../shared/player';
+import { Watch } from './watch';
 
 import type { MockInstance } from 'vitest';
 

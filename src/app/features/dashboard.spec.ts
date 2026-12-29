@@ -3,8 +3,6 @@ import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideRouter, Router } from '@angular/router';
 
-import { Dashboard } from './dashboard';
-import { RadarWidget } from './widgets/radar-widget';
 import { AmbientService } from '../core/ambient.service';
 import { type Board, BoardsStore } from '../core/boards.store';
 import { NhcService } from '../core/nhc.service';
@@ -13,6 +11,8 @@ import { RadarSources } from '../core/radar-sources';
 import { type HomeLocation, SettingsStore } from '../core/settings.store';
 import { STORAGE_BACKEND, type StorageBackend } from '../core/storage/storage-backend';
 import { LineupStore } from '../iptv/lineup.store';
+import { Dashboard } from './dashboard';
+import { RadarWidget } from './widgets/radar-widget';
 
 import type { MockInstance } from 'vitest';
 

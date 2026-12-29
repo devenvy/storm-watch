@@ -1,6 +1,7 @@
 import { computed, effect, inject, Injectable, signal, untracked } from '@angular/core';
 import { Router } from '@angular/router';
 
+import { LineupStore } from '../iptv/lineup.store';
 import { AmbientService, type PwsStation, STALE_MS } from './ambient.service';
 import { NhcService, type Storm } from './nhc.service';
 import {
@@ -13,7 +14,6 @@ import {
 } from './nws.service';
 import { SettingsStore } from './settings.store';
 import { Persist } from './storage/persist';
-import { LineupStore } from '../iptv/lineup.store';
 
 const POLL_MS = 60_000;
 /** Tropical data changes with 3-6 hourly advisories and costs 15 requests, so poll it less often. */

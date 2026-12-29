@@ -1,13 +1,13 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { Setup } from './setup';
 import { BoardsStore } from '../core/boards.store';
 import { NwsService, type PointInfo } from '../core/nws.service';
 import { type HomeLocation, SettingsStore } from '../core/settings.store';
 import { ShareService } from '../core/share';
 import { STORAGE_BACKEND, type StorageBackend } from '../core/storage/storage-backend';
 import { LineupStore } from '../iptv/lineup.store';
+import { Setup } from './setup';
 
 import type { Channel, Source } from '../iptv/models';
 import type { Mock, MockInstance } from 'vitest';

@@ -31,33 +31,27 @@
         <b>{{ s.tempF ?? '–' }}°</b><small>feels {{ s.feelsLikeF ?? '–' }}°</small>
       </div>
       <div>
-        <b>{{ s.windMph ?? '–' }}</b
-        ><small>wind {{ compass(s.windDir) }}</small>
+        <b>{{ s.windMph ?? '–' }}</b><small>wind {{ compass(s.windDir) }}</small>
       </div>
       <div>
-        <b>{{ s.gustMph ?? '–' }}</b
-        ><small>gust · max {{ s.maxGustMph ?? '–' }}</small>
+        <b>{{ s.gustMph ?? '–' }}</b><small>gust · max {{ s.maxGustMph ?? '–' }}</small>
       </div>
       <div>
-        <b>{{ s.rainRateIn ?? '–' }}</b
-        ><small>rain in/hr</small>
+        <b>{{ s.rainRateIn ?? '–' }}</b><small>rain in/hr</small>
       </div>
       <div>
-        <b>{{ s.rainTodayIn ?? '–' }}</b
-        ><small>rain today</small>
+        <b>{{ s.rainTodayIn ?? '–' }}</b><small>rain today</small>
       </div>
       @if (s.rainEventIn) {
         <div>
-          <b>{{ s.rainEventIn }}</b
-          ><small>storm total</small>
+          <b>{{ s.rainEventIn }}</b><small>storm total</small>
         </div>
       }
       <div>
         <b>{{ s.humidity ?? '–' }}%</b><small>humidity</small>
       </div>
       <div>
-        <b>{{ s.pressureInHg ?? '–' }}</b
-        ><small>inHg</small>
+        <b>{{ s.pressureInHg ?? '–' }}</b><small>inHg</small>
       </div>
     </div>
   }
@@ -88,19 +82,16 @@
           <b>{{ o.tempF ?? '–' }}°</b><small>feels {{ o.feelsLikeF ?? '–' }}°</small>
         </div>
         <div>
-          <b>{{ o.windMph ?? '–' }}</b
-          ><small>wind {{ compass(o.windDir) }}</small>
+          <b>{{ o.windMph ?? '–' }}</b><small>wind {{ compass(o.windDir) }}</small>
         </div>
         <div>
-          <b>{{ o.gustMph ?? '–' }}</b
-          ><small>gust</small>
+          <b>{{ o.gustMph ?? '–' }}</b><small>gust</small>
         </div>
         <div>
           <b>{{ o.humidity ?? '–' }}%</b><small>humidity</small>
         </div>
         <div>
-          <b>{{ o.pressureInHg ?? '–' }}</b
-          ><small>inHg</small>
+          <b>{{ o.pressureInHg ?? '–' }}</b><small>inHg</small>
         </div>
       </div>
       @if (o.text) {

@@ -1,9 +1,9 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { TropicalWidget } from './tropical-widget';
 import { AlertsStore } from '../../core/alerts.store';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
+import { TropicalWidget } from './tropical-widget';
 
 import type { Storm } from '../../core/nhc.service';
 

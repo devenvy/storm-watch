@@ -1,9 +1,9 @@
 import { TestBed } from '@angular/core/testing';
 
-import { LineupStore } from './lineup.store';
-import { parseM3u } from './sources';
 import { Persist } from '../core/storage/persist';
 import { STORAGE_BACKEND, type StorageBackend } from '../core/storage/storage-backend';
+import { LineupStore } from './lineup.store';
+import { parseM3u } from './sources';
 
 import type { Channel, Source } from './models';
 

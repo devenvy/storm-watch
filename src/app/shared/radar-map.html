@@ -34,8 +34,7 @@
     <button type="button" title="Last" aria-label="Last frame" (click)="go(last())">⏭</button>
     @if (frame(); as f) {
       <span class="time" [class.future]="f.kind === 'forecast'">
-        <b>{{ f.time | date: 'h:mm a' }}</b
-        ><small>{{ rel(f.time) }}</small>
+        <b>{{ f.time | date: 'h:mm a' }}</b><small>{{ rel(f.time) }}</small>
       </span>
     }
     <select

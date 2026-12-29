@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 
+import { LineupStore } from '../iptv/lineup.store';
 import { AlertsStore } from './alerts.store';
 import { AmbientService, type PwsStation } from './ambient.service';
 import { NhcService, type Storm } from './nhc.service';
@@ -8,7 +9,6 @@ import { dangerLabel, isDanger, type NwsAlert, NwsService, type Observation } fr
 import { type HomeLocation, SettingsStore } from './settings.store';
 import { Persist } from './storage/persist';
 import { STORAGE_BACKEND, type StorageBackend } from './storage/storage-backend';
-import { LineupStore } from '../iptv/lineup.store';
 
 import type { Mock } from 'vitest';
 

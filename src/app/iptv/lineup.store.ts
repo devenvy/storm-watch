@@ -1,8 +1,8 @@
 import { computed, effect, inject, Injectable, signal, untracked } from '@angular/core';
 
+import { Persist } from '../core/storage/persist';
 import { m3uChannels, xtreamChannels } from './sources';
 import { sanitizeLineup, sanitizeSource } from './validate';
-import { Persist } from '../core/storage/persist';
 
 import type { Channel, Lineup, Source } from './models';
 

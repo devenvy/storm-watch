@@ -2,9 +2,9 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import Hls from 'hls.js';
 
-import { PlayerWidget, statusText } from './player-widget';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
 import { LineupStore } from '../../iptv/lineup.store';
+import { PlayerWidget, statusText } from './player-widget';
 
 class MemoryBackend implements StorageBackend {
   readonly name = 'memory';

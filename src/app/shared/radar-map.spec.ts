@@ -1,7 +1,7 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { RadarMap } from './radar-map';
 import { type RadarFrame, type RadarSet, RadarSources } from '../core/radar-sources';
+import { RadarMap } from './radar-map';
 
 import type { WarningShape } from '../core/nws.service';
 import type { Mock } from 'vitest';

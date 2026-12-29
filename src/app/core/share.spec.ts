@@ -1,7 +1,7 @@
+import { sanitizeLineup, sanitizeSource } from '../iptv/validate';
 import { sanitizeBoards } from './boards.store';
 import { sanitizeLocation } from './settings.store';
 import { decodePayload, encodePayload, type SharePayload } from './share';
-import { sanitizeLineup, sanitizeSource } from '../iptv/validate';
 
 const loc = {
   lat: 31.22,
