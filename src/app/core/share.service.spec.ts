@@ -1,10 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 
+import { LineupStore } from '../iptv/lineup.store';
 import { BoardsStore } from './boards.store';
 import { type HomeLocation, SettingsStore } from './settings.store';
 import { decodePayload, encodePayload, type SharePayload, ShareService } from './share';
 import { STORAGE_BACKEND, type StorageBackend } from './storage/storage-backend';
-import { LineupStore } from '../iptv/lineup.store';
 
 import type { Lineup, Source } from '../iptv/models';
 import type { MockInstance } from 'vitest';

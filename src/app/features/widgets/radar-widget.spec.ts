@@ -1,10 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { RadarWidget } from './radar-widget';
 import { AlertsStore } from '../../core/alerts.store';
 import { type RadarSourceId, RadarSources } from '../../core/radar-sources';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
+import { RadarWidget } from './radar-widget';
 
 import type { HomeLocation } from '../../core/settings.store';
 

@@ -1,10 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { ConditionsWidget } from './conditions-widget';
 import { AlertsStore } from '../../core/alerts.store';
 import { SettingsStore } from '../../core/settings.store';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
+import { ConditionsWidget } from './conditions-widget';
 
 import type { PwsStation } from '../../core/ambient.service';
 import type { Observation } from '../../core/nws.service';

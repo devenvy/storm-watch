@@ -1,9 +1,9 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { AlertsWidget } from './alerts-widget';
 import { AlertsStore } from '../../core/alerts.store';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
+import { AlertsWidget } from './alerts-widget';
 
 import type { NwsAlert } from '../../core/nws.service';
 

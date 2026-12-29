@@ -1,10 +1,10 @@
 import { inject, Injectable } from '@angular/core';
 
+import { LineupStore } from '../iptv/lineup.store';
+import { sanitizeLineup, sanitizeSource } from '../iptv/validate';
 import { type Board, BoardsStore, sanitizeBoards } from './boards.store';
 import { type HomeLocation, sanitizeLocation, SettingsStore } from './settings.store';
 import { Persist } from './storage/persist';
-import { LineupStore } from '../iptv/lineup.store';
-import { sanitizeLineup, sanitizeSource } from '../iptv/validate';
 
 import type { Lineup, Source } from '../iptv/models';
 

@@ -1,5 +1,5 @@
-import { AmbientService, parseStations, STALE_MS } from './ambient.service';
 import { miles } from '../shared/format';
+import { AmbientService, parseStations, STALE_MS } from './ambient.service';
 
 const NOW = Date.UTC(2026, 9, 10, 2);
 const dev = (

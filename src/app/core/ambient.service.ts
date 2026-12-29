@@ -1,8 +1,8 @@
 import { Injectable } from '@angular/core';
 
+import { miles } from '../shared/format';
 import { num, str } from './guards';
 import { FETCH_TIMEOUT_MS } from './nws.service';
-import { miles } from '../shared/format';
 
 /**
  * Public stations on the Ambient Weather Network (the map at ambientweather.net). This is the same keyless,

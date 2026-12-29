@@ -1,9 +1,9 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { ChannelsWidget } from './channels-widget';
 import { STORAGE_BACKEND, type StorageBackend } from '../../core/storage/storage-backend';
 import { LineupStore } from '../../iptv/lineup.store';
+import { ChannelsWidget } from './channels-widget';
 
 class MemoryBackend implements StorageBackend {
   readonly name = 'memory';
